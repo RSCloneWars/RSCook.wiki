@@ -3,8 +3,7 @@
 2. Из форка создаем на компьютере локальную копию  
 `git clone <адрес вашего форка>`
 3. Создаем ссылку на оригинальный репозиторий проекта (это нужно для того, чтобы подтягивать себе изменения, которые были внесены другими участниками)  
-`git remote add upstream git@github.com:RSCloneWars/RSCook.git`</br>
-или, если нет ssh-key - `https://github.com/RSCloneWars/RSCook.git`
+`git remote add upstream git@github.com:RSCloneWars/RSCook.git` <br>или, если нет ssh-key - `https://github.com/RSCloneWars/RSCook.git`.<br>
 Теперь, если набрать в консоли команду `git remote`, увидим ссылку не только на свой личный форк (origin), но и на репозиторий проекта (upstream).
 
 #### Цикл разработки
