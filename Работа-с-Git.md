@@ -13,12 +13,12 @@
 `git checkout -b feature-1`
 3. Вносим изменения, коммитим  
 `git add .`  
-`git commit -m "feat: add special feature"`
+`git commit -m "feat: add special feature --no-verify"`
 4. После окончания работы над фичей снова подтягиваем изменения из ветки develop оригинального репозитория  
 `git pull upstream develop`
 5. Если есть конфликты, то решаем их, вносим необходимые изменения  
 `git add .`  
-`git commit -m "fix: resolve conflicts"`
+`git commit -m "fix: resolve conflicts --no-verify"`
 6. Пушим изменения в свой личный репозиторий (форк)  
 `git push origin <название текущей ветки>`
 7. Переходим в личный репозиторий и создаем PR в ветку `develop` оригинального репозитория
